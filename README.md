@@ -70,6 +70,7 @@ assets/world_110m.json     World map shapes (so the map works offline)
 PM_Exposure_Dashboard.spec PyInstaller build file
 requirements.txt           Python packages
 ```
+<img width="2559" height="1001" alt="image" src="https://github.com/user-attachments/assets/73e6b97c-0c83-43d4-a0d6-770554cd37a6" />
 
 ## Data sources
 
